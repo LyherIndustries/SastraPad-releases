@@ -21,8 +21,8 @@ Go to the **[Latest Release](https://github.com/LyherIndustries/SastraPad-releas
 
 | File | Type | Best For |
 | :--- | :--- | :--- |
-| **`SastraPad_0.1.1_x64-setup.exe`** *(recommended)* | Windows Installer | Easy install with Start Menu / Desktop shortcut & uninstaller |
-| **`SastraPad_0.1.1_x64_en-US.msi`** | MSI Installer | IT / enterprise Windows Installer setup |
+| **`SastraPad_0.2.0_x64-setup.exe`** *(recommended)* | Windows Installer | Easy install with Start Menu / Desktop shortcut & uninstaller |
+| **`SastraPad_0.2.0_x64_en-US.msi`** | MSI Installer | IT / enterprise Windows Installer setup |
 | **`SastraPad.exe`** | Portable Standalone | Run directly with no installation |
 
 > **Note:** On first launch, Windows SmartScreen may show *"Windows protected your PC"* because the app is indie/unsigned. Click **More info → Run anyway**.
