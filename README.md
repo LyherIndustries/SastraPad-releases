@@ -4,17 +4,19 @@ Official Windows downloads for **SastraPad**, a lightweight offline editor for c
 
 ## Download
 
-**Status:** v0.1.1 is the latest preview (22 Dec 2026). No stable release yet.
+**Status:** v0.1.1 is the latest release (22 Dec 2026).
 
-- [View v0.1.1 preview release and changelog](https://github.com/LyherIndustries/SastraPad-releases/releases/tag/v0.1.1)
+- [View v0.1.1 release and changelog](https://github.com/LyherIndustries/SastraPad-releases/releases/tag/v0.1.1)
 - [Download Windows x64 setup (.exe, 2.60 MB)](https://github.com/LyherIndustries/SastraPad-releases/releases/download/v0.1.1/SastraPad_0.1.1_x64-setup.exe)
 - [Download Windows x64 MSI (3.43 MB)](https://github.com/LyherIndustries/SastraPad-releases/releases/download/v0.1.1/SastraPad_0.1.1_x64_en-US.msi)
+- [Download portable Windows EXE (6.44 MB)](https://github.com/LyherIndustries/SastraPad-releases/releases/download/v0.1.1/SastraPad.exe)
 - [View all releases](https://github.com/LyherIndustries/SastraPad-releases/releases)
 
 GitHub-reported SHA-256:
 
-- Setup EXE: `01f36fc0d962b350e6870212691c58d19bbaa7133b6d0e488c026358be6acb75`
-- MSI: `8bdb9d74c0daaafa94e373e3f5f86748ea9fafea4fdc0d8e44c50700db43829a`
+- Setup EXE: `a0eba8c4e8bc9075e02a5161273f8d9d0e1bdb319348885557f45c0f31a91c2e`
+- MSI: `44cf05705513f5b5d2a73c9af549c7108e27f914b0f696fa33de96da6f088279`
+- Portable EXE: `9f723c70071b8163f88beb7a90b83d0c2b73fd791f0907b184cb3813fe225d4b`
 
 Windows installation testing, signature verification and independent checksum verification are pending.
 
@@ -22,17 +24,18 @@ This repository distributes compiled application installers and release document
 
 ## Installing
 
-1. Open the Releases page and select the latest stable version when available, or the preview if you wish to evaluate it.
+1. Open the Releases page and select the latest release.
 2. Read its release notes and system requirements.
-3. Download the Windows installer matching your architecture.
+3. Download the Windows installer matching your architecture, or the portable EXE.
 4. Verify the SHA-256 checksum against the release asset digest or published checksum list.
-5. Run the verified installer. If Windows reports an unsigned or untrusted publisher, do not bypass the warning blindly; check the release signing status and download origin first.
+5. Run the verified installer or portable executable. If Windows reports an unsigned or untrusted publisher, do not bypass the warning blindly; check the release signing status and download origin first.
 
 ## Release format
 
 Each release will include, when applicable:
 
 - Versioned Windows installer (.exe or .msi).
+- Portable Windows executable.
 - SHA256SUMS.txt or a published SHA-256 digest.
 - Release notes, supported architecture, known issues and signing status.
 - Installation and upgrade instructions.
