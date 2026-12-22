@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">SastraPad app icon</title>
+  <desc id="desc">Two angular palm-leaf manuscript strips form an S around blue code brackets on a navy badge.</desc>
+  <rect x="20" y="20" width="472" height="472" rx="108" fill="#162447"/>
+  <g transform="translate(256 256) scale(0.76) translate(-256 -256) translate(-27 -244)">
+    <path fill="#0485F6" d="M108 498L188 467V505L250 559Z M366 452L465 507L405 526V490Z"/>
+    <path fill="#0485F6" d="M260 450L268 468L239 491L266 516L258 533L217 491Z M313 446H330L293 534H275Z M349 448L393 489L352 532L342 516L370 490L341 465Z"/>
+    <path fill="#F5F7FA" fill-rule="evenodd" d="M107 405L163 336L459 274L404 394L107 483Z
+      M210 359L387 320L384 334L208 373Z
+      M207 396L380 358L377 371L205 410Z
+      M177 389A12 12 0 1 1 153 389A12 12 0 1 1 177 389Z"/>
+    <path fill="#F5F7FA" fill-rule="evenodd" d="M102 726L149 595L465 522V600L413 661Z
+      M180 623L356 583L353 597L177 637Z
+      M173 660L351 620L348 634L170 674Z
+      M432 600A12 12 0 1 1 408 600A12 12 0 1 1 432 600Z"/>
+  </g>
+</svg>

@@ -1,58 +1,110 @@
-# SastraPad Releases
+<p align="center">
+  <img src="assets/sastrapad-icon.svg" alt="SastraPad Logo" width="96" height="96" />
+</p>
 
-Official Windows downloads for **SastraPad**, a lightweight offline editor for code, notes and tasks by [Lyher Industries](https://github.com/LyherIndustries), an independent technology initiative from Cambodia.
+<h1 align="center">SastraPad</h1>
 
-## Download
+<p align="center">
+  <strong>A light, offline Windows editor for code, notes, tasks, snippets, and encrypted credentials.</strong><br />
+  <em>Named after the Cambodian palm-leaf manuscripts (សាស្ត្រា) · Made by <strong>LyherIndustries</strong></em>
+</p>
 
-**Status:** v0.1.1 is the latest release (22 Dec 2026).
+<p align="center">
+  <img src="screenshots/sastrapad-v0.1.1.png" alt="SastraPad v0.1.1 Screenshot" width="90%" />
+</p>
 
-- [View v0.1.1 release and changelog](https://github.com/LyherIndustries/SastraPad-releases/releases/tag/v0.1.1)
-- [Download Windows x64 setup (.exe, 2.60 MB)](https://github.com/LyherIndustries/SastraPad-releases/releases/download/v0.1.1/SastraPad_0.1.1_x64-setup.exe)
-- [Download Windows x64 MSI (3.43 MB)](https://github.com/LyherIndustries/SastraPad-releases/releases/download/v0.1.1/SastraPad_0.1.1_x64_en-US.msi)
-- [Download portable Windows EXE (6.44 MB)](https://github.com/LyherIndustries/SastraPad-releases/releases/download/v0.1.1/SastraPad.exe)
-- [View all releases](https://github.com/LyherIndustries/SastraPad-releases/releases)
+---
 
-GitHub-reported SHA-256:
+## Download (Windows 10 / 11 — x64)
 
-- Setup EXE: `a0eba8c4e8bc9075e02a5161273f8d9d0e1bdb319348885557f45c0f31a91c2e`
-- MSI: `44cf05705513f5b5d2a73c9af549c7108e27f914b0f696fa33de96da6f088279`
-- Portable EXE: `9f723c70071b8163f88beb7a90b83d0c2b73fd791f0907b184cb3813fe225d4b`
+Go to the **[Latest Release](https://github.com/LyherIndustries/SastraPad-releases/releases/latest)** and pick one:
 
-Windows installation testing, signature verification and independent checksum verification are pending.
+| File | Type | Best For |
+| :--- | :--- | :--- |
+| **`SastraPad_0.1.1_x64-setup.exe`** *(recommended)* | Windows Installer | Easy install with Start Menu / Desktop shortcut & uninstaller |
+| **`SastraPad_0.1.1_x64_en-US.msi`** | MSI Installer | IT / enterprise Windows Installer setup |
+| **`SastraPad.exe`** | Portable Standalone | Run directly with no installation |
 
-This repository distributes compiled application installers and release documentation only. The application source code is maintained separately.
+> **Note:** On first launch, Windows SmartScreen may show *"Windows protected your PC"* because the app is indie/unsigned. Click **More info → Run anyway**.
 
-## Installing
+---
 
-1. Open the Releases page and select the latest release.
-2. Read its release notes and system requirements.
-3. Download the Windows installer matching your architecture, or the portable EXE.
-4. Verify the SHA-256 checksum against the release asset digest or published checksum list.
-5. Run the verified installer or portable executable. If Windows reports an unsigned or untrusted publisher, do not bypass the warning blindly; check the release signing status and download origin first.
+## Why SastraPad?
 
-## Release format
+- **Fast & Lightweight:** Tiny installer (~2.6 MB), low RAM usage, shared editor view across all tabs.
+- **100% Local & Offline:** No account required, no cloud sync, no tracking.
+- **All-in-One Workspace:** Code editor, plain `.txt` / `.md` notes, Kanban task board, reusable snippets, PDF viewer, and an encrypted password vault in one window.
+- **Cambodian-Friendly:** Built-in **Khmer (`ខ្មែរ`) & English** UI and reliable Khmer text search.
+- **Calm Angkor Design:** **Angkor Glass (Light)**, **Angkor Night (Dark)**, **Follow Windows**, and **Lite mode** (turns off glass effects for older PCs).
 
-Each release will include, when applicable:
+---
 
-- Versioned Windows installer (.exe or .msi).
-- Portable Windows executable.
-- SHA256SUMS.txt or a published SHA-256 digest.
-- Release notes, supported architecture, known issues and signing status.
-- Installation and upgrade instructions.
+## Key Features
 
-## Maintainer checklist
+### Editor & Files
+- **GitHub Light & GitHub Dark** syntax highlighting (JS/TS, JSX/TSX, JSON, HTML/Svelte/XML, CSS, Markdown, Rust, Python, SQL)
+- Multi-cursor editing (`Ctrl+D`), Find & Replace with regex (`Ctrl+F`), font zoom (`Ctrl + Mouse Wheel`, `Ctrl+` / `Ctrl-` / `Ctrl+0`)
+- Drag & drop files directly from Windows Explorer into SastraPad
+- Drag & drop files/folders inside the File Tree (just like VS Code)
+- Right-click & `...` menu (**Open**, **Rename**, **Delete…**) with safe delete confirmation modal
+- **Search all files (`Ctrl+Shift+F`)** with live Khmer & English results
+- **Compare Changes on Disk** when an open file changes outside SastraPad
+- Auto-recovery of unsaved drafts across restarts + **Close all tabs** confirmation queue
 
-Before publishing a stable installer:
+### Notes, Markdown & PDF
+- Quick notes default to **`.txt`** (or type any extension like `.md`, `.py`, `.sql` for instant syntax highlighting)
+- Press **`Ctrl+S`** to choose where to save using Windows **Save As**
+- **Markdown Viewer:** `Edit` | `Split` | `View` (`Ctrl+Shift+V`) with live tables, checklists, code blocks, and Khmer text
+- **PDF Viewer:** Opens `.pdf` files fast inside a tab with zoom, search, page navigation, and print
 
-- Build from the intended verified source revision; record version, source commit and build date.
-- Verify Windows installation, launch, core features and uninstall/upgrade on supported systems.
-- Review bundled licenses and scan the release artifact; confirm no secrets, personal data or development files are included.
-- Sign the installer when available, record actual signing status, and generate SHA-256 checksums.
-- Create a version tag, attach tested binaries and checksums to a GitHub Release, and clearly mark preview builds as prereleases.
-- Test the public download link and verify checksums after upload. Do not publish untested files as stable.
+### Tasks, Snippets & Vault (Top Bar)
+- **Tasks:** Drag-and-drop Kanban board (**Todo**, **Doing**, **Done**) with archive & undo
+- **Snippets:** Save short code/commands to **Copy** or **Insert** later, with search, tags, and pinning
+- **Credential Vault:** Encrypted per-project storage (**Argon2id** + **ChaCha20-Poly1305**) for API keys, database passwords, and tokens, with auto-lock and clipboard auto-clear
+  - *Important: If you forget your master password, vault data cannot be recovered.*
 
-## Support
+### Built-in Updates & Bug Reports
+- **Update Notifier:** Automatically checks this repository for new releases and shows a download pill when a newer version is available (also in **Settings → Updates → Check**).
+- **Direct Bug Report:** Send bugs straight from **Settings → Report bug to Dev** or **`Ctrl+Shift+P`** without opening a browser.
 
-Report reproducible issues using this repository’s [Issues](https://github.com/LyherIndustries/SastraPad-releases/issues). Do not include passwords, credentials, private files or vault contents in public reports.
+---
 
-SastraPad is a project of Lyher Industries.
+## Keyboard Shortcuts
+
+| Shortcut | Action |
+| :--- | :--- |
+| `Ctrl+P` | Quick open file or note |
+| `Ctrl+Shift+P` | Command palette |
+| `Ctrl+Shift+F` | Search inside all files (Khmer & English) |
+| `Ctrl+F` | Find / Replace in current file |
+| `Ctrl+O` | Open file |
+| `Ctrl+Shift+O` | Select folder |
+| `Ctrl+N` / `Ctrl+Shift+N` | New tab / New note |
+| `Ctrl+S` | Save / Save As |
+| `Ctrl+W` | Close tab |
+| `Ctrl+Shift+V` | Toggle Markdown preview (`Edit` / `Split` / `View`) |
+| `Ctrl+D` | Select next occurrence (multi-cursor) |
+| `Ctrl + Wheel` / `Ctrl+` / `Ctrl-` / `Ctrl+0` | Zoom font in / out / reset |
+| `Ctrl+B` | Toggle left sidebar |
+
+---
+
+## Where Your Data Is Stored
+
+| Data | Location |
+| :--- | :--- |
+| Code, notes & PDFs | Your chosen folders on your PC |
+| Tasks, snippets, settings, recent folders & unsaved drafts | Local SQLite database (`sastrapad.db`) in app data |
+| Encrypted credentials | Local encrypted file (`vault.enc`) in app data |
+
+---
+
+## System Requirements
+- **Windows 10 (1803+) or Windows 11** (64-bit)
+- **WebView2 Runtime** (already included on Windows 11 and updated Windows 10)
+
+---
+
+## Support & Credits
+- **Made by:** **LyherIndustries** © 2026
+- **Report a bug or send feedback:** Use **Settings → Report bug to Dev** inside the app, or message on Telegram: **https://t.me/honglyher**
