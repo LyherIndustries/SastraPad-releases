@@ -4,15 +4,19 @@ Official Windows downloads for **SastraPad**, a lightweight offline editor for c
 
 ## Download
 
-**Status:** v0.1.0 is available as an early preview. No stable release yet.
+**Status:** v0.1.1 is the latest preview (22 Dec 2026). No stable release yet.
 
-- [View v0.1.0 preview release](https://github.com/LyherIndustries/SastraPad-releases/releases/tag/v0.1.0)
-- [Download Windows x64 setup (.exe, 2.59 MB)](https://github.com/LyherIndustries/SastraPad-releases/releases/download/v0.1.0/SastraPad_0.1.0_x64-setup.exe)
-- [View official releases](https://github.com/LyherIndustries/SastraPad-releases/releases)
+- [View v0.1.1 preview release and changelog](https://github.com/LyherIndustries/SastraPad-releases/releases/tag/v0.1.1)
+- [Download Windows x64 setup (.exe, 2.60 MB)](https://github.com/LyherIndustries/SastraPad-releases/releases/download/v0.1.1/SastraPad_0.1.1_x64-setup.exe)
+- [Download Windows x64 MSI (3.43 MB)](https://github.com/LyherIndustries/SastraPad-releases/releases/download/v0.1.1/SastraPad_0.1.1_x64_en-US.msi)
+- [View all releases](https://github.com/LyherIndustries/SastraPad-releases/releases)
 
-GitHub-reported SHA-256: `9a2770b98b04a8582e326d58cbe5184e4e6cded601b08c09d7fb65d92df1a88a`
+GitHub-reported SHA-256:
 
-The preview predates the latest logo update. Windows installation testing, signature verification and independent checksum verification are pending.
+- Setup EXE: `01f36fc0d962b350e6870212691c58d19bbaa7133b6d0e488c026358be6acb75`
+- MSI: `8bdb9d74c0daaafa94e373e3f5f86748ea9fafea4fdc0d8e44c50700db43829a`
+
+Windows installation testing, signature verification and independent checksum verification are pending.
 
 This repository distributes compiled application installers and release documentation only. The application source code is maintained separately.
 
